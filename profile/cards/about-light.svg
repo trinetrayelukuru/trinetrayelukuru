@@ -1,0 +1,17 @@
+
+    <svg width="1280" height="250" viewBox="0 0 1280 250" xmlns="http://www.w3.org/2000/svg">
+      <style>
+        .card-bg { background: %%CARD_LIGHT%; width: 100%; height: 100%; }
+        .text-color { fill: %%TEXT_LIGHT%; }
+        .secondary-color { fill: %%SECONDARY_LIGHT%; }
+        .grid-line { stroke: %%GRID_LIGHT%; stroke-width: 1; }
+        @keyframes card-build { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      </style>
+      <rect class="card-bg" rx="12" ry="12"/>
+      <text x="20" y="40" class="text-color" font-family="JetBrains Mono, monospace" font-size="16" font-weight="400">About</text>
+      <g transform="translate(20, 80)">
+        42 total contributions</g>
+      <g transform="translate(20, 110)">
+        <line x1="0" y1="0" x2="800" y2="0" class="grid-line"/><text x="810" y="5" class="secondary-color" font-size="12">building intelligent systems with LLM agents</text><line x1="0" y1="25" x2="800" y2="25" class="grid-line"/><text x="810" y="30" class="secondary-color" font-size="12">learning about multi-agent architectures</text><line x1="0" y1="50" x2="800" y2="50" class="grid-line"/><text x="810" y="55" class="secondary-color" font-size="12">shipped an AI file summarizer prototype</text><line x1="0" y1="75" x2="800" y2="75" class="grid-line"/><text x="810" y="80" class="secondary-color" font-size="12">started exploring GitHub in 2024</text><line x1="0" y1="100" x2="800" y2="100" class="grid-line"/><text x="810" y="105" class="secondary-color" font-size="12">shipping something</text><line x1="0" y1="125" x2="800" y2="125" class="grid-line"/><text x="810" y="130" class="secondary-color" font-size="12">shipping something</text><line x1="0" y1="150" x2="800" y2="150" class="grid-line"/><text x="810" y="155" class="secondary-color" font-size="12">shipping something</text><line x1="0" y1="175" x2="800" y2="175" class="grid-line"/><text x="810" y="180" class="secondary-color" font-size="12">shipping something</text><line x1="0" y1="200" x2="800" y2="200" class="grid-line"/><text x="810" y="205" class="secondary-color" font-size="12">shipping something</text><line x1="0" y1="225" x2="800" y2="225" class="grid-line"/><text x="810" y="230" class="secondary-color" font-size="12">shipping something</text>
+      </g>
+    </svg>

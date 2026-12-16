@@ -1,0 +1,78 @@
+{
+  "username": "trinetrayelukuru",
+  "name": "yelukuru trinetra naga sai",
+  "role": "Full stack developer",
+  "location": "Vellore, India",
+  "bio": "chill",
+  "twitter": null,
+  "instagram": null,
+  "linkedin": "https://www.linkedin/in/yelkuru-trinetra-11b75124b/",
+  "email": "yelukurutrinetra@gmail.com",
+  "avatar": "https://avatars.githubusercontent.com/u/198341820?v=4",
+  
+  "about_messages": [
+    "building intelligent systems with LLM agents",
+    "learning about multi-agent architectures", 
+    "shipped an AI file summarizer prototype",
+    "started exploring GitHub in 2024"
+  ],
+
+  "stack": [
+    "Python",
+    "JavaScript", 
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Django",
+    "MongoDB",
+    "Git"
+  ],
+
+  "projects": [
+    {
+      "name": "book-exchange",
+      "link": "https://github.com/trinetrayelukuru/book-exchange",
+      "description": "Repository for book exchange platform",
+      "language": "HTML",
+      "tags": ["web", "fullstack"]
+    },
+    {
+      "name": "cloud-vault",
+      "link": "https://github.com/trinetrayelukuru/cloud-vault",
+      "description": "Cloud storage and vault solution",
+      "language": "JavaScript",
+      "tags": ["cloud", "security"]
+    },
+    {
+      "name": "codechef",
+      "link": "https://github.com/trinetrayelukuru/codechef",
+      "description": "Competitive programming solutions",
+      "language": "CSS",
+      "tags": ["algorithms", "competitive"]
+    },
+    {
+      "name": "Offline-AI-Assistant",
+      "link": "https://github.com/trinetrayelukuru/Offline-AI-Assistant",
+      "description": "Offline AI models for Android using Termux",
+      "language": "Python",
+      "tags": ["ai", "offline", "android"]
+    }
+  ],
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "accent": "#F1E2DD"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "accent": "#24100F"
+    }
+  }
+}
