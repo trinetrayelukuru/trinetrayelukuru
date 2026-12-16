@@ -33,6 +33,7 @@
   
     <rect class="sq" x="34" y="34" width="12" height="12" rx="3" fill="#FF5A5E" style="animation: sqLoop 12s ease-in-out 0ms infinite"/>
     <text x="56" y="45" font-size="18" font-weight="700" class="txt">Offline-AI-Assistant</text>
+    <text x="572" y="45" text-anchor="end" font-size="13" font-weight="700" class="sec">★ 2</text>
     <text x="596" y="45" text-anchor="end" font-size="16" font-weight="700" fill="#E1141A">↗</text>
     <text x="34" y="84" font-size="14" class="sec">Run offline AI models on Android with Termux,</text>
     <text x="34" y="106" font-size="14" class="sec">llama.cpp, Qwen2.5-Coder &amp; SmolVLM.</text>

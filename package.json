@@ -6,6 +6,8 @@
   "scripts": {
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
+    "verify": "node profile/verify.mjs",
+    "preview": "node profile/preview.mjs",
     "build": "node profile/fetch.mjs && node profile/render.mjs"
   },
   "repository": {

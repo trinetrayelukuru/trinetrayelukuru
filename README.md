@@ -48,3 +48,7 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" alt="Git push footer" width="100%"></picture>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=trinetrayelukuru&color=e1141a&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+</p>

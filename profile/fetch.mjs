@@ -35,6 +35,7 @@ const query = `
         nodes {
           name
           stargazerCount
+          forkCount
           primaryLanguage {
             name
             color
@@ -107,6 +108,15 @@ async function fetchGitHubData() {
 
   const repos = user.repositories?.nodes ?? [];
   const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazerCount ?? 0), 0);
+  const repoDetails = Object.fromEntries(
+    repos.map((repo) => [
+      repo.name,
+      {
+        stars: repo.stargazerCount ?? 0,
+        forks: repo.forkCount ?? 0,
+      },
+    ]),
+  );
 
   const languageMap = new Map();
   for (const repo of repos) {
@@ -138,6 +148,7 @@ async function fetchGitHubData() {
       followers: user.followers?.totalCount ?? 0,
     },
     languages,
+    repoDetails,
     calendar,
   };
 

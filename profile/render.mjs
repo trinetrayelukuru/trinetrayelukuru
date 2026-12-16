@@ -114,6 +114,14 @@ function buildSampleData() {
       { name: 'HTML', size: 9000 },
       { name: 'CSS', size: 6000 },
     ],
+    repoDetails: {
+      'Offline-AI-Assistant': { stars: 2, forks: 0 },
+      'tutor-ai': { stars: 0, forks: 0 },
+      'cloud-vault': { stars: 0, forks: 0 },
+      'ranaha-gold': { stars: 0, forks: 0 },
+      'secure-chat-': { stars: 0, forks: 0 },
+      'book-exchange': { stars: 0, forks: 0 },
+    },
     calendar: {
       totalContributions: total,
       weeks,
@@ -372,15 +380,25 @@ async function renderHeader(theme, mode, avatarGrid) {
       26% { fill: ${theme.squares[3]}; }
       34%, 100% { fill: ${theme.squares[4]}; }
     }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
   `;
+
+  const statusLine = config.status
+    ? `<rect class="sq" x="${startX}" y="366" width="10" height="10" rx="3" fill="${theme.squares[4]}" style="animation: statusPulse 2.4s ease-in-out infinite"/>
+       <text x="${startX + 20}" y="376" font-size="13" font-weight="700" fill="${theme.squares[3]}">${esc(config.status)}</text>`
+    : '';
 
   const body = `
     ${avatarSvg}
     ${nameSvg}
-    <text x="${startX}" y="276" font-size="22" font-weight="700" class="txt">${esc(config.fullName)}</text>
-    <text x="${startX}" y="310" font-size="16" font-weight="400" class="sec">${esc(config.role)}</text>
-    <rect x="${startX}" y="334" width="12" height="12" rx="3" fill="${theme.squares[3]}"/>
-    <text x="${startX + 22}" y="345" font-size="14" font-weight="400" class="sec">${esc(config.location)}  ·  @${esc(config.username)}</text>
+    <text x="${startX}" y="272" font-size="22" font-weight="700" class="txt">${esc(config.fullName)}</text>
+    <text x="${startX}" y="306" font-size="16" font-weight="400" class="sec">${esc(config.role)}</text>
+    <rect x="${startX}" y="330" width="12" height="12" rx="3" fill="${theme.squares[3]}"/>
+    <text x="${startX + 22}" y="341" font-size="14" font-weight="400" class="sec">${esc(config.location)}  ·  @${esc(config.username)}</text>
+    ${statusLine}
   `;
 
   return wrapSvg(1280, 420, theme, extraCss, body);
@@ -684,9 +702,13 @@ async function renderProjectsHeading(theme) {
   return wrapSvg(1280, 74, theme, '', body);
 }
 
-async function renderProjectCard(theme, project, index) {
+async function renderProjectCard(theme, project, index, repoDetails) {
   const descLines = wrapText(project.description, 52);
   const tags = (project.tags || []).slice(0, 3);
+  const stats = repoDetails?.[project.name];
+  const starBadge = stats
+    ? `<text x="572" y="45" text-anchor="end" font-size="13" font-weight="700" class="sec">★ ${stats.stars}</text>`
+    : '';
   let tagX = 34;
   let tagsSvg = '';
   tags.forEach((tag, ti) => {
@@ -705,6 +727,7 @@ async function renderProjectCard(theme, project, index) {
   const body = `
     <rect class="sq" x="34" y="34" width="12" height="12" rx="3" fill="${theme.squares[4]}" style="animation: sqLoop 12s ease-in-out ${index * 120}ms infinite"/>
     <text x="56" y="45" font-size="18" font-weight="700" class="txt">${esc(project.name)}</text>
+    ${starBadge}
     <text x="596" y="45" text-anchor="end" font-size="16" font-weight="700" fill="${theme.squares[3]}">↗</text>
     <text x="34" y="84" font-size="14" class="sec">${esc(descLines[0] || '')}</text>
     ${descLines[1] ? `<text x="34" y="106" font-size="14" class="sec">${esc(descLines[1])}</text>` : ''}
@@ -805,6 +828,10 @@ ${linksRow}
 <p align="center">
   ${picture('footer', 'Git push footer', '100%')}
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=${esc(config.username)}&color=e1141a&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 `;
 }
 
@@ -830,7 +857,7 @@ async function main() {
     tasks.push([`streak-${mode}.svg`, renderStreak(theme, data)]);
     tasks.push([`projects-heading-${mode}.svg`, renderProjectsHeading(theme)]);
     (config.projects || []).forEach((proj, idx) => {
-      tasks.push([`project-${idx}-${mode}.svg`, renderProjectCard(theme, proj, idx)]);
+      tasks.push([`project-${idx}-${mode}.svg`, renderProjectCard(theme, proj, idx, data.repoDetails)]);
     });
     (config.links || []).slice(0, 4).forEach((link, idx) => {
       tasks.push([`link-${idx}-${mode}.svg`, renderLinkCard(theme, link, idx)]);
