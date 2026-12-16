@@ -32,4 +32,4 @@ I'm a passionate developer exploring the world of code, automation, and creative
 
 ---
 
-*⭐️ From [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)*
+*⭐️ From [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)*
