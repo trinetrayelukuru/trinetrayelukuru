@@ -4,12 +4,21 @@
         .card-bg { background: %%CARD_LIGHT%; width: 100%; height: 100%; }
         .text-color { fill: %%TEXT_LIGHT%; }
         .secondary-color { fill: %%SECONDARY_LIGHT%; }
-        @keyframes lang-in { from { opacity: 0; width: 0; } to { opacity: 1; width: 10%; } }
+        @keyframes lang-in { from { opacity: 0; } to { opacity: 1; } }
       </style>
       <rect class="card-bg" rx="12" ry="12"/>
       <text x="20" y="40" class="text-color" font-family="JetBrains Mono, monospace" font-size="16" font-weight="400">Languages</text>
       <g transform="translate(20, 70)">
-        <rect x="0" y="0" width="63" height="25" fill="%%ACCENT_LIGHT%" class="lang-square" style="animation: lang-in 0s ease forwards; width: 0;"/><text x="70" y="16" class="secondary-color" font-family="JetBrains Mono, monospace" font-size="11">Python</text><rect x="0" y="28" width="63" height="25" fill="%%ACCENT_LIGHT%" class="lang-square" style="animation: lang-in 0.1s ease forwards; width: 0;"/><text x="70" y="44" class="secondary-color" font-family="JetBrains Mono, monospace" font-size="11">JavaScript</text><rect x="0" y="56" width="63" height="25" fill="%%ACCENT_LIGHT%" class="lang-square" style="animation: lang-in 0.2s ease forwards; width: 0;"/><text x="70" y="72" class="secondary-color" font-family="JetBrains Mono, monospace" font-size="11">TypeScript</text>
+        <g transform="translate(0, 0)">
+            <rect x="0" y="0" width="6" height="6" fill="#A98F8B" rx="0"/><rect x="6" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="12" y="0" width="6" height="6" fill="#A98F8B" rx="0"/><rect x="18" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="24" y="0" width="6" height="6" fill="#A98F8B" rx="0"/><rect x="30" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="36" y="0" width="6" height="6" fill="#A98F8B" rx="0"/><rect x="42" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="48" y="0" width="6" height="6" fill="#A98F8B" rx="0"/><rect x="54" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/>
+            <text x="0" y="20" class="secondary-color" font-family="JetBrains Mono, monospace" font-size="11">Python: 10%</text>
+          </g><g transform="translate(63, 0)">
+            <rect x="0" y="0" width="6" height="6" fill="#F1E2DD" rx="0"/><rect x="6" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="12" y="0" width="6" height="6" fill="#F1E2DD" rx="0"/><rect x="18" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="24" y="0" width="6" height="6" fill="#F1E2DD" rx="0"/><rect x="30" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="36" y="0" width="6" height="6" fill="#F1E2DD" rx="0"/><rect x="42" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="48" y="0" width="6" height="6" fill="#F1E2DD" rx="0"/><rect x="54" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/>
+            <text x="0" y="20" class="secondary-color" font-family="JetBrains Mono, monospace" font-size="11">JavaScript: 27%</text>
+          </g><g transform="translate(126, 0)">
+            <rect x="0" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="6" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="12" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="18" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="24" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="30" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="36" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="42" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="48" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/><rect x="54" y="0" width="6" height="6" fill="#7A5E5A" rx="0"/>
+            <text x="0" y="20" class="secondary-color" font-family="JetBrains Mono, monospace" font-size="11">TypeScript: 59%</text>
+          </g>
       </g>
       <g transform="translate(20, 280)">
         <text x="0" y="20" class="legend" font-family="JetBrains Mono, monospace" font-size="11">10x10 grid = 100%</text>

@@ -3,7 +3,7 @@
 chill
 
 <p align="center">
-  <img src="https://github.com/trinetrayelukuru.png?size=200" alt="Profile picture" />
+  <img src="https://github.com/trinetrayelukuru.png?size=200" alt="Profile picture"/>
 </p>
 
 <!-- Generated SVG Cards -->
@@ -38,7 +38,7 @@ chill
     <img src="profile/cards/stats-light.svg" alt="Stats card" style="width:50%; display:inline-block;">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/card/languages-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
     <img src="profile/cards/languages-light.svg" alt="Languages card" style="width:50%; display:inline-block;">
   </picture>
@@ -78,11 +78,11 @@ chill
 
 <!-- GitHub Stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trinetrayelukuru&layout=compact&theme=radical&count_private=true&hide=html,css" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trinetrayelukuru&layout=compact&theme=radical&count_private=true&hide=html,css" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=trinetrayelukuru&show_icons=true&theme=radical&count_private=false" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=trinetrayelukuru&show_icons=true&theme=radical&count_private=false" alt="GitHub Stats"/>
 </p>
 
-*Generated with ❤️ using animated SVG cards*
+*Generated with ❤️ using contribution square cards*
