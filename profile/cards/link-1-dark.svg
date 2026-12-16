@@ -1,0 +1,42 @@
+<svg width="300" height="104" viewBox="0 0 300 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAW8ABAAAAAACwAAAAVhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AgQQRCAqJLIdTCygAATYCJANMBCAFhD4HIAwHG+cIIwM1gVGqIPvngW0MfSzEmMwyTVGGDHNhW1jGiXns/1mOLWSLM1ZEjsN6du2Gdfh+bcHztVa+/3t2aq77CFitvLA7BBVgFTtrZ0M27CIUkgVCTbjzb2f9hZysFHgxysxysi878Q8nxtEtXcFqwereVazuqkOY3Kt56BmHgXv9XwYf/eBY6t9H2TdIBuDTGz9FBXWvG2gEo8gSKcC1jmg8ty3mNeuElPjtBSJAOgCgeAgGIYaPEBAgWLIQBLCUa5U1tJzWgkI8gBQAASz9CNmY4zm7lI6CckBGh+c5ik+YoRwbyaatrjAoBCQDD4Cg6KPI7XBPJ2UvMdBIJwGsSbaXeYSBARTSmJSFXVcPAFyi2vL6+/8thl9P2qtlHXn5ELRRPwPV8hCEAAXy5QD1snes9aezgPXHhrOyEBrVy8cgqGQDAAEMoOLJXtBzgH5uIPMAuQIAOIxkm9xIuWx7eLFKOQRUw8xw8ggIi0rKWP4AKfg0YFEhZHoPN7edcMxhR/ZFOmC/PRQIjZwgKbIg5mFvfHxBtkMeA8Ugn9KLrokUUg9PHw8oUp9e4YoyS63NyCoszMvN7MlMX4oePBCTePjQJe/fxyYe2OgeGt53yYciVhzhvXsu5tQZ51ljdYzWLYkm7iRxp/GVWyY3muJtkW2cAR/d8txeGmItFstWZNT1JwYHWL0CBDrFWImSjs4ON6vcvXszBLEMJ64rSoY6TOg54YxTVm9BBpv2b9ILz7vWgYokao1hPhRAjwaw4izKpi08TrIeWA2dY+nb4VzW3r97b8ww70z7DhXsPVJmdv4I6TwttoXXbGS4uhh0nVI3LusfxC3vmElehW99wUbnIDy/MbogiYsueZ7wXFcjiwiHQGzD5wix9X4qgrALRVYcIhgxPk7gyDxCKJPVMCUCdzF/zmIi29wFWD9D+Q85nB6h+oca/C8yuIy0ymXQnZaJnssFeD8BC6dSGoM9wmpXGAMVf+IWSjqFLaLChZMjgqHR72C+iFycQWurA/AzPJa1qrYWYWaVGlfEftxWSMVVClyJ7cG4FTKMQvYgXcFQEe4QiW0o4BZb71b8LWfFWL2k2YOcFP91w0Iyre4jenDaf2gSp/C2PKBjnmw4zeS+Pc0A+2e4N3j0m+9m3p2qwNG/oX+W8qd7+ije71tMDdqp51xggKUXBmq6cdUUpWE9xiT0j/+RyjElZgOxXmOgrhUz0ZA2eMNWLmzCEXJMgVGYDfinF+Yp5UHm4EF48CvzVYlO7GHAYJE9EWdt0IagpEyOkUj/92FTcXDpivrdG+Neq3HcR9H76qUatvwT5BXd6ilyg1ELsfXLKC0dGRuL0OenZa1dvUf4OLlAL6PJBZx/pO9tYxGVp+hRzfRJoSvl17qDSevUfO7AACuO8UID/at4y3irwNA27mJbO8PlMu1ti5eT3UgB4JPbZU0IjJkYbaboIQLooPfgVvrzhaz4t8CYTwBP7xw9kFz+ya3PvxSpITWaN4CPAiBwHrp1EoP/XzUPWSz5vDQCWzCCFXCwKNKB3dEOQwxkDngD8JNGAN4jQJ7tAo7x9VzNoIAjYhAvDTjn54sllPvKUjK5wTLE7WB5tPOyYpSimT6tOkUE0imc4snwSBaEsS85m2JgWEwEK2pWGisswMXAI8DHL22ORxohiRUQlaISExUzguHhkxHGStLzSEoJ4F6LQ2iUkICA38WpFXCGciyscXMI49qHf4xd42ClmLjlkj5qbbXx9wiH9gc847A5opa8FYM8XLwRXOZW9ItJUtn6ZR6UFpcyhofHJ4BtznAa5Yr7bDwNc+X5mxyQw6JaKkIAofFUpDZf9HYBAA==) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAW0ABAAAAAACtQAAAVXAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAgQQRCAqJLIdECygAATYCJANMBCAFhCYHIAwHG64IIxF2c3HKJ/vngd3w4ZAAUqvtMJhvs7VTfaoBRlWRMAJvYASuiDSvcyf2MYhorazuWbqZB2QVAFIE5HYT3g8KlSi2gDIqClVYEruH4d/T3qBk9HlQ6wkFmVvTOgOzo75E/Y36O+n/LgD6H8Af/g/3M/1vUdggGUIzHv2iRdkfRfZFAx1xB0WBlF1zJN6wbYTVOY7LB4gAWQCA4iEYBJ8AISJCsOQiCGCpogqZMm3OfGLxAAYFIIBlCJMIzzl65fY1+3eSCMj8ubPr7AMzWGM92b5r3XZiAdHBAyBKByhiH+zpYn2MD5qqFsBssLWshCwtAIUMiqWw46xJAK7UccT0DcwgXFm66pDLH+ZBW3QJ6vARhAgFigDS1HZo0+b9AnyaOVpyEYrwMAgqefQBehgS6GPQxQD9QUraAEVl7dRS2g2gjKsZIuqYABc7CChe/GB00TcoUvkcbDw8PDp3MZOeOeeMk07pC3TMUYcSFDNBBpULrxBHi/sD2QOQp1AGFJX0oSq+M7g4rD5YUKQpq8Bl5eRaKDu3pKSwIIeUE78mnZsT04XJ/LzrnZ3FJlNQOgE0noR7p8PEiiOemXG+U2ecZ43VBbvnwpJ52EkyBqUj2VAlD9BSHNtJqffMV+CkL7yjNiHQboGtlmY+XJIINnKRabIDBKJjlvjJos+a4Tx45tWyAustgsOcsZKtjiG0LoK1OkgNgexqeGLYi1/CbBQ3IhmI00yBSGFMEGEFrUYQXidMC1ZjGGZN1OmmjDt/MaPSmGHd0dmc4/N5Bti1Qu1qG21ePAGlA0eJ65sEFU4dtmluzqYzQONZ2LFsz+2wsOQVtPsFIH7p2f0qbNNreM9LEL8gxLFd1BprWxOjxoJ3ZnPWU2stjCEqQqF0UZopPdQK7RT+oPf/o7Zaa3IDEC3h6z6sw7n70vqhFfyNW2DTCWUejWMXoaShslQh7o8V9RksSKdT3dVnTa9r1HFWmWhttHLGjqLltcVCoI9jSoSMF/lo/xJ+LGJzwYv/WBcoHCHbQStxjiEPUUPdTdUQCVrKbooWVGTY7bQaa+vuVoDKfjZrfeAVORTFdf3VZQ2egQR2vzKNWVhrpNPx2oyPYczB3jAuh1Y8uIYB6RK+V7Ntfu/FuCt5B7Z90nwGMV1aXimlPb4TqiwpXF14KQRERf3o6nymWMCSWT0GFDeSaYQqDlULzEXd6AqJTn2dYh3is5VsWUFDiSQeTQtcEq1GlHwwdPD40PHp0HQylXIoBMozaE8nosZVtBoigUtT4WqkrxNcvC+cHAnPINndSS1UZlJLtyV7a+wiU+7pN7E4m/QKPWMTztJKsYZGL/euRV34o+QcqZmpEGEifAfNpLOl04VJDKiykcEoIqmMLovCZEd0bEskrekfwV+Wu3p1bhlWmQXKk6JHq1Y9KiLfhE1bCIGAggK/IAbmIEp6TOpVBNBh3othfbcsuWP+R8Z8At68uHoMHP/1sz//GqxQg/kiBCgAAq+dRxfncJ4/D2EoyULVomeBCyJnjQ3sqUIIUmdeOpihHARQBOA/rQJeI0AhlyJuB/2czKCAIzWIlwEef/RlQhVPZErEY5lhGCdlHi2slvlUME0a0ESDjkAWJbKAiMeyXLKwDzMPC8wdH/DZ/LxOmxd1aBC03dXJRzrbMBvq7xAF/IHKtoDXqUawDjT1vVaSq8gkUk33Spq1crBssp7fZo63R6c49vb7GYFgHzYXfGR2ok6tVMYAGccIKSlGp92Ioy7V2mWnXQGslL2kTRSvH+yoIxDa0dz367JXOQI+Qg9zJcwxXBqhWDeIkAFSel8Gt93xzgEAAAA=) format('woff2');
+    }
+  
+    text { font-family: 'JetBrains Mono', monospace; }
+    .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 2; }
+    .txt { fill: #FBF3EC; }
+    .sec { fill: #A98F8B; }
+    .sq { transform-box: fill-box; transform-origin: center; }
+    @keyframes sqLoop {
+      0%, 68% { opacity: 1; transform: scale(1); }
+      72%, 77% { opacity: 0.12; transform: scale(0.45); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="298" height="102" rx="16"/>
+  
+    <g style="animation: sqLoop 12s ease-in-out 90ms infinite">
+      <rect x="20" y="30" width="44" height="44" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <g transform="translate(28, 38)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#FBF3EC" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></g>
+      <text x="80" y="46" font-size="15" font-weight="700" class="txt">GitHub</text>
+      <text x="80" y="68" font-size="12" class="sec">@trinetrayelukuru</text>
+      <rect x="268" y="46" width="10" height="10" rx="3" fill="#E1141A"/>
+    </g>
+  
+</svg>

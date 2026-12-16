@@ -4,22 +4,26 @@
   "description": "👋 Hi, I'm **Trinetra Naga Sai**!",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/trinetrayelukuru/trinetrayelukuru.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Yelukuru Trinetra Naga Sai",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/trinetrayelukuru/trinetrayelukuru/issues"
   },
   "homepage": "https://github.com/trinetrayelukuru/trinetrayelukuru#readme",
   "dependencies": {
-    "sharp": "^0.35.6",
-    "simple-icons": "^16.41.0"
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
   }
 }

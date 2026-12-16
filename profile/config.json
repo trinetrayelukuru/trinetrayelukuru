@@ -1,78 +1,131 @@
 {
   "username": "trinetrayelukuru",
-  "name": "yelukuru trinetra naga sai",
-  "role": "Full stack developer",
+  "shortName": "TRINETRA",
+  "fullName": "Yelukuru Trinetra Naga Sai",
+  "role": "AI, Full Stack & IoT Developer · VIT Vellore · Cisco Intern",
   "location": "Vellore, India",
-  "bio": "chill",
-  "twitter": null,
-  "instagram": null,
-  "linkedin": "https://www.linkedin/in/yelkuru-trinetra-11b75124b/",
-  "email": "yelukurutrinetra@gmail.com",
-  "avatar": "https://avatars.githubusercontent.com/u/198341820?v=4",
-  
-  "about_messages": [
-    "building intelligent systems with LLM agents",
-    "learning about multi-agent architectures", 
-    "shipped an AI file summarizer prototype",
-    "started exploring GitHub in 2024"
+  "avatar": "profile/avatar.png",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/198341820?v=4",
+  "about": [
+    {
+      "message": "building AI engineering, full-stack & IoT systems",
+      "date": "2026-12"
+    },
+    {
+      "message": "exploring LangGraph, CrewAI & multi-agent workflows",
+      "date": "2026-12"
+    },
+    {
+      "message": "interned at Cisco · shipping cloud & AI prototypes",
+      "date": "2026-11"
+    },
+    {
+      "message": "started B.Tech CSE (IoT) at VIT Vellore (CGPA 7.6)",
+      "date": "2024-08"
+    }
   ],
-
   "stack": [
     "Python",
-    "JavaScript", 
-    "TypeScript",
+    "Java",
+    "C++",
+    "JavaScript",
     "React",
     "Node.js",
-    "Django",
+    "Express",
     "MongoDB",
-    "Git"
+    "OpenAI",
+    "Hugging Face",
+    "LangGraph",
+    "Git",
+    "Linux",
+    "Vercel",
+    "Figma",
+    "Arduino"
   ],
-
   "projects": [
     {
-      "name": "book-exchange",
-      "link": "https://github.com/trinetrayelukuru/book-exchange",
-      "description": "Repository for book exchange platform",
-      "language": "HTML",
-      "tags": ["web", "fullstack"]
+      "name": "Offline-AI-Assistant",
+      "link": "https://github.com/trinetrayelukuru/Offline-AI-Assistant",
+      "description": "Run offline AI models on Android with Termux, llama.cpp, Qwen2.5-Coder & SmolVLM.",
+      "language": "Python",
+      "tags": ["offline-ai", "llm", "android"]
+    },
+    {
+      "name": "tutor-ai",
+      "link": "https://github.com/trinetrayelukuru/tutor-ai",
+      "description": "AI-powered interactive tutoring platform with LLM backend and web frontend.",
+      "language": "Python",
+      "tags": ["ai", "llm", "python"]
     },
     {
       "name": "cloud-vault",
       "link": "https://github.com/trinetrayelukuru/cloud-vault",
-      "description": "Cloud storage and vault solution",
+      "description": "Full-stack cloud storage and vault solution with client and server.",
       "language": "JavaScript",
-      "tags": ["cloud", "security"]
+      "tags": ["cloud", "fullstack", "storage"]
     },
     {
-      "name": "codechef",
-      "link": "https://github.com/trinetrayelukuru/codechef",
-      "description": "Competitive programming solutions",
-      "language": "CSS",
-      "tags": ["algorithms", "competitive"]
+      "name": "ranaha-gold",
+      "link": "https://github.com/trinetrayelukuru/ranaha-gold",
+      "description": "Full-stack web application built with Next.js, Tailwind CSS and Supabase.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "supabase", "typescript"]
     },
     {
-      "name": "Offline-AI-Assistant",
-      "link": "https://github.com/trinetrayelukuru/Offline-AI-Assistant",
-      "description": "Offline AI models for Android using Termux",
+      "name": "secure-chat-",
+      "link": "https://github.com/trinetrayelukuru/secure-chat-",
+      "description": "Encrypted messaging client and server with custom protocol and UI.",
       "language": "Python",
-      "tags": ["ai", "offline", "android"]
+      "tags": ["security", "chat", "python"]
+    },
+    {
+      "name": "book-exchange",
+      "link": "https://github.com/trinetrayelukuru/book-exchange",
+      "description": "Full-stack book exchange platform with Node.js, models and dashboard.",
+      "language": "JavaScript",
+      "tags": ["web", "fullstack", "nodejs"]
     }
   ],
-
+  "links": [
+    {
+      "name": "Instagram",
+      "label": "@trinetrayelukuru",
+      "url": "https://instagram.com/trinetrayelukuru",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "label": "@trinetrayelukuru",
+      "url": "https://github.com/trinetrayelukuru",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "yelkuru-trinetra",
+      "url": "https://www.linkedin.com/in/yelkuru-trinetra-11b75124b/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "label": "yelukurutrinetra@gmail.com",
+      "url": "mailto:yelukurutrinetra@gmail.com",
+      "icon": "gmail"
+    }
+  ],
   "colors": {
     "light": {
       "card": "#FBF3EC",
       "border": "#EAD3CC",
       "text": "#1E0B0C",
       "secondary": "#7A5E5A",
-      "accent": "#F1E2DD"
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
     },
     "dark": {
       "card": "#140A0B",
       "border": "#2E1A1C",
       "text": "#FBF3EC",
       "secondary": "#A98F8B",
-      "accent": "#24100F"
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
     }
   }
 }

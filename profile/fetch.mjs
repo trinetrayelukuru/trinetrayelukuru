@@ -1,146 +1,152 @@
 #!/usr/bin/env node
-/* fetch.mjs - Fetches GitHub profile data using GraphQL API */
-import fs from 'fs';
-import path from 'path';
+/**
+ * fetch.mjs - Fetches public GitHub data via the GraphQL API.
+ * Saves results to profile/data/github.json.
+ * Exits cleanly without error if GITHUB_TOKEN is not set.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
 
-const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
-const USERNAME = 'trinetrayelukuru';
-
+const CONFIG_PATH = path.resolve('profile/config.json');
+const OUTPUT_DIR = path.resolve('profile/data');
+const OUTPUT_FILE = path.join(OUTPUT_DIR, 'github.json');
 const API_URL = 'https://api.github.com/graphql';
 
+const config = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8'));
+const USERNAME = config.username;
+const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
+
 if (!GITHUB_TOKEN) {
-  console.log('ℹ️  GITHUB_TOKEN not set - using sample data');
-  // Create sample data structure when no token
-  fs.mkdirSync(path.resolve('profile/data'), { recursive: true });
-  const sampleData = {
-    name: 'yelukuru trinetra naga sai',
-    bio: 'chill',
-    avatarUrl: 'https://avatars.githubusercontent.com/u/198341820?v=4',
-    contributionsCollection: {
-      contributionCalendar: {
-        totalContributions: 42
-      }
-    },
-    publicRepositories: 8,
-    followers: { totalCount: 2 },
-    pullRequests: { totalCount: 15 },
-    issues: { totalCount: 10 },
-    starredRepositories: { totalCount: 5 },
-    login: 'trinetrayelukuru'
-  };
-  fs.writeFileSync(
-    path.join(path.resolve('profile/data'), 'github.json'),
-    JSON.stringify(sampleData, null, 2)
-  );
+  console.log('GITHUB_TOKEN is not set. Skipping GitHub GraphQL fetch (render.mjs will use sample data if no cached data exists).');
+  process.exit(0);
 }
 
 const query = `
   query($login: String!) {
     user(login: $login) {
+      login
       name
-      bio
       avatarUrl
-      twitterUsername
-      linkedinUsername
-      websiteUrl
-      createdAt
-      reputation
       followers {
         totalCount
       }
-      following {
+      repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
         totalCount
-      }
-      publicRepositories
-      repositories(licenseInfo: null, last: 100) {
         nodes {
           name
-          description
-          url
+          stargazerCount
           primaryLanguage {
             name
+            color
           }
-          diskUsage
-          languages(first: 10) {
+          languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
             edges {
+              size
               node {
                 name
-                size
+                color
               }
             }
           }
-          updatedAt
         }
       }
-      pullRequests(first: 50) {
+      pullRequests(first: 1) {
         totalCount
       }
-      issues(first: 50) {
-        totalCount
-      }
-      starredRepositories(first: 100) {
+      issues(first: 1) {
         totalCount
       }
       contributionsCollection {
+        totalCommitContributions
+        totalPullRequestContributions
+        totalIssueContributions
+        restrictedContributionsCount
         contributionCalendar {
           totalContributions
+          weeks {
+            contributionDays {
+              date
+              contributionCount
+              contributionLevel
+            }
+          }
         }
       }
     }
   }
 `;
 
-async function fetchData() {
-  try {
-    const response = await fetch(API_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        ...(GITHUB_TOKEN && { Authorization: `Bearer ${GITHUB_TOKEN}` }),
-      },
-      body: JSON.stringify({
-        query,
-        variables: { login: USERNAME }
-      }),
-    });
+async function fetchGitHubData() {
+  const response = await fetch(API_URL, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': `${USERNAME}-profile-cards`,
+      Authorization: `Bearer ${GITHUB_TOKEN}`,
+    },
+    body: JSON.stringify({
+      query,
+      variables: { login: USERNAME },
+    }),
+  });
 
-    if (response.status === 404) {
-      console.error('❌ User not found');
-      process.exit(1);
-    }
-
-    if (!response.ok) {
-      const errText = await response.text();
-      throw new Error(`GitHub API error: ${response.status} - ${errText}`);
-    }
-
-    const result = await response.json();
-    
-    if (result.errors) {
-      console.error('❌ GraphQL errors:', result.errors);
-      process.exit(1);
-    }
-
-    const userData = result.data.user;
-    const outputPath = path.resolve('profile/data');
-    
-    if (!fs.existsSync(outputPath)) {
-      fs.mkdirSync(outputPath, { recursive: true });
-    }
-    
-    fs.writeFileSync(
-      path.join(outputPath, 'github.json'),
-      JSON.stringify(userData, null, 2)
-    );
-    
-    console.log('✅ GitHub data fetched successfully');
-    console.log(`   Repos: ${userData.publicRepositories}`);
-    console.log(`   Followers: ${userData.followers.totalCount}`);
-    console.log(`   Contributions: ${userData.contributionsCollection.contributionCalendar.totalContributions}`);
-  } catch (error) {
-    console.error('❌ Fetch error:', error.message);
-    process.exit(1);
+  if (!response.ok) {
+    const text = await response.text();
+    throw new Error(`GitHub GraphQL API error (${response.status}): ${text}`);
   }
+
+  const payload = await response.json();
+  if (payload.errors) {
+    throw new Error(`GraphQL errors: ${JSON.stringify(payload.errors)}`);
+  }
+
+  const user = payload.data?.user;
+  if (!user) {
+    throw new Error(`User "${USERNAME}" not found.`);
+  }
+
+  const repos = user.repositories?.nodes ?? [];
+  const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazerCount ?? 0), 0);
+
+  const languageMap = new Map();
+  for (const repo of repos) {
+    for (const edge of repo.languages?.edges ?? []) {
+      const langName = edge.node?.name;
+      if (!langName) continue;
+      const existing = languageMap.get(langName) ?? { name: langName, size: 0, color: edge.node.color || '#E1141A' };
+      existing.size += edge.size ?? 0;
+      languageMap.set(langName, existing);
+    }
+  }
+
+  const languages = [...languageMap.values()].sort((a, b) => b.size - a.size);
+  const calendar = user.contributionsCollection?.contributionCalendar ?? { totalContributions: 0, weeks: [] };
+
+  const normalized = {
+    fetchedAt: new Date().toISOString(),
+    login: user.login,
+    name: user.name,
+    avatarUrl: user.avatarUrl,
+    stats: {
+      commits:
+        (user.contributionsCollection?.totalCommitContributions ?? 0) +
+        (user.contributionsCollection?.restrictedContributionsCount ?? 0),
+      prs: user.pullRequests?.totalCount ?? 0,
+      issues: user.issues?.totalCount ?? 0,
+      stars: totalStars,
+      repos: user.repositories?.totalCount ?? repos.length,
+      followers: user.followers?.totalCount ?? 0,
+    },
+    languages,
+    calendar,
+  };
+
+  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(normalized, null, 2));
+  console.log(`Saved GitHub data for ${USERNAME} to ${OUTPUT_FILE}`);
 }
 
-fetchData();
+fetchGitHubData().catch((err) => {
+  console.error('Failed to fetch GitHub data:', err.message);
+  process.exit(1);
+});
